@@ -65,3 +65,4 @@ var bg=document.querySelector(".burger");if(bg)bg.onclick=function(){document.qu
 badge();
 })();
 (function(){var h=document.head,l=document.createElement("link");l.rel="stylesheet";l.href="assets/fx.css";h.appendChild(l);var s=document.createElement("script");s.src="assets/fx.js";document.body.appendChild(s)})();
+(function(){var s=document.createElement("script");s.src="assets/fx2.js";document.body.appendChild(s)})();
