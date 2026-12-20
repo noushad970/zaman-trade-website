@@ -64,3 +64,4 @@ location.href="mailto:"+MAIL+"?subject="+encodeURIComponent(g("subject")||"Websi
 var bg=document.querySelector(".burger");if(bg)bg.onclick=function(){document.querySelector(".menu").classList.toggle("open")};
 badge();
 })();
+(function(){var h=document.head,l=document.createElement("link");l.rel="stylesheet";l.href="assets/fx.css";h.appendChild(l);var s=document.createElement("script");s.src="assets/fx.js";document.body.appendChild(s)})();
