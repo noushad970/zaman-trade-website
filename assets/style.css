@@ -164,3 +164,57 @@ footer .cols{grid-template-columns:1fr}
 }
 
 [data-fb].fb img{display:none}[data-fb].fb:after{content:attr(data-fb);font-size:64px}.card .im.fb:after{font-size:42px}
+/* ===== Theme colours + mobile fixes ===== */
+:root{--gold:#f0b429;--lime:#7bd88f;--teal:#1b8a7a;--clay:#d9822b;--olive:#8aa92f;--sun:#fff4d6;--aqua:#def3ee;--peach:#fdebd8;--sage:#e7f4df}
+.promo{background:linear-gradient(90deg,#08461f,#0f7a3c 55%,#1b8a7a)}
+.btn-p{background:linear-gradient(135deg,#0f7a3c,#0b5d2e);box-shadow:0 8px 18px rgba(11,93,46,.22)}
+.btn-p:hover{background:linear-gradient(135deg,#0b5d2e,#08461f)}
+.tag{display:flex;align-items:center;gap:8px;color:var(--g3)}
+.tag:before{content:"";width:24px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--gold),var(--lime))}
+.s.alt{background:linear-gradient(180deg,#eef8f1,#fff 70%)}
+.trust{background:linear-gradient(90deg,#fff8e1,#fff 45%,#eaf7ef)}
+.trust .wrap>div:nth-child(1) .ico{background:#dff3e5;color:#0b5d2e}
+.trust .wrap>div:nth-child(2) .ico{background:#fff1cc;color:#a86f0c}
+.trust .wrap>div:nth-child(3) .ico{background:#ddf1ee;color:#16746a}
+.trust .wrap>div:nth-child(4) .ico{background:#fdebd8;color:#b2601a}
+.cat{border-top:3px solid var(--cc,#1c9a4b)}
+.cats .cat:nth-child(6n+1){--cc:#1c9a4b}.cats .cat:nth-child(6n+2){--cc:#f0b429}.cats .cat:nth-child(6n+3){--cc:#1b8a7a}
+.cats .cat:nth-child(6n+4){--cc:#d9822b}.cats .cat:nth-child(6n+5){--cc:#8aa92f}.cats .cat:nth-child(6n+6){--cc:#c8a02a}
+.cats .cat:nth-child(6n+1) .ico{background:#dff3e5}.cats .cat:nth-child(6n+2) .ico{background:#fff1cc}.cats .cat:nth-child(6n+3) .ico{background:#ddf1ee}
+.cats .cat:nth-child(6n+4) .ico{background:#fdebd8}.cats .cat:nth-child(6n+5) .ico{background:#e7f4df}.cats .cat:nth-child(6n+6) .ico{background:#f6ecd0}
+.cat:hover{border-color:var(--cc)}
+.card .im{background:linear-gradient(135deg,#f6f7f2,#e8f5ec)}
+.card:nth-child(4n+2) .im{background:linear-gradient(135deg,#f9f6ea,#fff1cc)}
+.card:nth-child(4n+3) .im{background:linear-gradient(135deg,#f1f8f6,#ddf1ee)}
+.card:nth-child(4n+4) .im{background:linear-gradient(135deg,#fbf5ef,#fdebd8)}
+.card .ct{display:inline-flex;align-items:center;gap:6px}
+.card .ct:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.svc .box{border-top:3px solid var(--cc,#1c9a4b)}
+.svc .box:nth-child(3n+1){--cc:#1c9a4b}.svc .box:nth-child(3n+2){--cc:#f0b429}.svc .box:nth-child(3n+3){--cc:#1b8a7a}
+.svc .box:nth-child(3n+1) .ico{background:#dff3e5}.svc .box:nth-child(3n+2) .ico{background:#fff1cc}.svc .box:nth-child(3n+3) .ico{background:#ddf1ee}
+.loc .box{border-left:4px solid var(--cc,#1c9a4b)}
+.loc .box:nth-child(4n+1){--cc:#1c9a4b}.loc .box:nth-child(4n+2){--cc:#f0b429}.loc .box:nth-child(4n+3){--cc:#1b8a7a}.loc .box:nth-child(4n+4){--cc:#d9822b}
+.sis .box:nth-child(3n+2) .top{background:linear-gradient(135deg,#c8891a,#f0b429)}
+.sis .box:nth-child(3n+3) .top{background:linear-gradient(135deg,#127063,#1b8a7a)}
+.stats div:nth-child(1){background:#dff3e5}.stats div:nth-child(2){background:#fff1cc}.stats div:nth-child(3){background:#ddf1ee}.stats div:nth-child(4){background:#fdebd8}
+.stats div:nth-child(2) b{color:#a86f0c}.stats div:nth-child(3) b{color:#16746a}.stats div:nth-child(4) b{color:#b2601a}
+.tile:nth-child(4n+2):before{background:linear-gradient(to top,rgba(10,70,62,.9),rgba(10,70,62,.05) 65%)}
+.tile:nth-child(4n+3):before{background:linear-gradient(to top,rgba(110,70,10,.88),rgba(110,70,10,.05) 65%)}
+.tile:nth-child(4n+4):before{background:linear-gradient(to top,rgba(60,80,15,.9),rgba(60,80,15,.05) 65%)}
+.cta2{background:linear-gradient(120deg,#0b5d2e,#0f7a3c 55%,#1b8a7a)}
+.hero-card{border-top:5px solid var(--gold)}
+.logo{background:linear-gradient(#fff,#f7fbf8);transition:border-color .2s,box-shadow .2s}
+.logo:hover{border-color:var(--gold)}
+.logo img{width:100%;height:100%;max-height:none;object-fit:contain}
+.logo{padding:8px}
+footer.site{background:linear-gradient(160deg,#0a2e18,#0c3d20 60%,#0f4a2a);border-top:3px solid var(--gold)}
+@media(max-width:760px){
+header.site{background:#faf9f4;backdrop-filter:none}
+.logo{aspect-ratio:4/3;padding:6px;border-radius:12px}
+.logos{gap:10px}
+.tabbar a span{position:relative;display:inline-block}
+.tabbar .qcount{margin:0!important;top:-5px;left:100%!important;transform:translateX(-45%)}
+.tabbar a.on{color:var(--g);box-shadow:inset 0 3px 0 var(--gold)}
+.tabbar{box-shadow:0 -6px 18px rgba(11,93,46,.08)}
+.cats{gap:12px}.card .ct{font-size:10.5px}
+}
