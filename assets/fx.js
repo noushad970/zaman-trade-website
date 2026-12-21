@@ -28,7 +28,7 @@ function seeds(h){var T=window.THREE;if(!T)return;var cv=d.createElement("canvas
 var r=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true});r.setPixelRatio(Math.min(devicePixelRatio||1,2));
 var sc=new T.Scene(),cam=new T.PerspectiveCamera(45,1,.1,100);cam.position.z=14;
 sc.add(new T.AmbientLight(0xffffff,.75));var dl=new T.DirectionalLight(0xffffff,.9);dl.position.set(4,6,8);sc.add(dl);
-var N=innerWidth<760?26:60,g=new T.SphereGeometry(.34,24,18);g.scale(1,1.9,.8);
+var N=innerWidth<760?26:60,g=new T.SphereGeometry(.34,24,18);g.scale(1,1.9,.8);(function(p){for(var i=0;i<p.count;i++){var y=p.getY(i),k=y>0?1-.6*Math.min(1,y/.65):1;p.setX(i,p.getX(i)*k);p.setZ(i,p.getZ(i)*k)}g.computeVertexNormals()})(g.attributes.position);
 var m=new T.InstancedMesh(g,new T.MeshStandardMaterial({color:0xffffff,roughness:.45,metalness:.1}),N),C=[0xe9d79a,0xb8e0a0,0xa8e6b9,0xf3e7b0],S=[],o=new T.Object3D(),R=Math.random;
 for(var i=0;i<N;i++){m.setColorAt(i,new T.Color(C[i%4]));S.push({x:1+R()*13,y:(R()-.5)*14,z:-6+R()*10,rx:R()*6,ry:R()*6,vx:(R()-.5)*.012,vy:(R()-.5)*.012,ph:R()*6,k:.38+R()*.55})}
 m.instanceColor.needsUpdate=true;sc.add(m);
