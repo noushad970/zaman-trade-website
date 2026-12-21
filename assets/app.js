@@ -67,3 +67,4 @@ badge();
 (function(){var h=document.head,l=document.createElement("link");l.rel="stylesheet";l.href="assets/fx.css";h.appendChild(l);var s=document.createElement("script");s.src="assets/fx.js";document.body.appendChild(s)})();
 (function(){var s=document.createElement("script");s.src="assets/fx2.js";document.body.appendChild(s)})();
 (function(){var s=document.createElement("script");s.src="assets/notice.js";document.body.appendChild(s)})();
+(function(){var s=document.createElement("script");s.src="assets/fx3d.js";document.body.appendChild(s)})();
